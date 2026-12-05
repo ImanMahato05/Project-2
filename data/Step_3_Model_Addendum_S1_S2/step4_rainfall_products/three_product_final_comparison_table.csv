@@ -1,0 +1,4 @@
+Product,N,S1_effect_95CI,S2_effect_95CI,S2_direction,S2_smallness,GP_r_vs_Daymet,GP_r_vs_NLDAS,GP_r_vs_Maurer
+Daymet,12124,"-4.92% (-8.22, -1.50)","-0.18% (-3.11, 2.85)",Not supported,Supported,1.0,0.8660567633342007,0.9179879440121892
+NLDAS,12124,"-7.24% (-10.68, -3.66)","-2.44% (-5.64, 0.87)",Not supported,Not supported,0.8660567633342007,1.0,0.8917546729321895
+Maurer,12124,"-7.64% (-10.33, -4.87)","-3.15% (-5.43, -0.81)",Supported,Not supported,0.9179879440121892,0.8917546729321895,1.0

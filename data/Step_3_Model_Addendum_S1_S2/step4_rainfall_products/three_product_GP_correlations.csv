@@ -1,0 +1,4 @@
+product_1,product_2,n,pearson_GP_correlation
+Daymet,NLDAS,12124,0.8660567633342007
+Daymet,Maurer,12124,0.9179879440121892
+NLDAS,Maurer,12124,0.8917546729321895
