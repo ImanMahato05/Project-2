@@ -1,0 +1,4 @@
+product,variable_1,variable_2,within_correlation,absolute_correlation,above_0_8
+Daymet,GP,f,0.9099460423041478,0.9099460423041478,True
+NLDAS,GP,f,0.9036281848879598,0.9036281848879598,True
+Maurer,GP,f,0.8982562147349339,0.8982562147349339,True

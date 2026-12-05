@@ -1,0 +1,8 @@
+descriptor,standardized_variable,mean,sample_sd
+log_storage,z_log_storage,5.276101539076123,0.5074621005154927
+geol_permeability,z_geol_permeability,-13.891436241610737,1.2463970092061518
+carbonate_rocks_frac,z_carbonate_rocks_frac,0.1297289925985528,0.2781106213948861
+recession_constant,z_recession_constant,0.9116035525246294,0.05187419175643883
+aridity,z_aridity,0.966367951699119,0.4819536042343824
+p_mean,z_p_mean,3.3945752947247376,1.2635106651299928
+mean_wet_day_depth,z_mean_wet_day_depth,11.159558327395436,2.489143468112053
