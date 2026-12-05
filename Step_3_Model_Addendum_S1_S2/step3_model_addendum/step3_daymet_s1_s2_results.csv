@@ -1,3 +1,0 @@
-Model,Observations,Catchments,HUC4_clusters,Effect_percent,CI_lower_percent.2.5 %,CI_upper_percent.97.5 %,P_value,Direction,Smallness
-S1,14863,447,112,-4.04154270005359,-7.1207745354637,-0.86022486372368,0.0136437162586258,Negative direction detected,Not classified as small
-S2,14862,447,112,1.57606304055482,-1.19490241742445,4.42473956564677,0.264986609647471,No detectable direction,Small (within ±5%)
